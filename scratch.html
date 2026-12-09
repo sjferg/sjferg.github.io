@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luka Dončić | Luka Magic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- My from-scratch stylesheet -->
+    <link rel="stylesheet" href="scratch.css">
+</head>
+<body id="top">
+
+    <!-- Navigation div -->
+    <div class="nav">
+        <a class="nav-brand" href="#top">Luka Magic</a>
+        <div class="nav-links">
+            <a href="#career">Career</a>
+            <a href="#video">Highlights</a>
+            <a href="#stats">Stats</a>
+            <a href="game.html">Play My Game</a>
+            <a class="nav-home" href="index.html">My Résumé</a>
+        </div>
+    </div>
+
+    <!-- Hero div -->
+    <div class="hero">
+        <div class="hero-text">
+            <p class="eyebrow">Los Angeles Lakers · #77 · Slovenia</p>
+            <h1>Luka Dončić</h1>
+            <p class="tagline">From a 16-year-old pro in Madrid to one of the best scorers in the NBA.</p>
+            <a class="button" href="#career">See his journey</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/jersey-77.svg" alt="Purple and gold number 77 jersey">
+        </div>
+    </div>
+
+    <!-- Quick facts div -->
+    <div class="facts">
+        <div class="fact"><span class="fact-number">6×</span><span class="fact-label">NBA All-Star</span></div>
+        <div class="fact"><span class="fact-number">6×</span><span class="fact-label">All-NBA First Team</span></div>
+        <div class="fact"><span class="fact-number">2×</span><span class="fact-label">NBA Scoring Champion</span></div>
+        <div class="fact"><span class="fact-number">2019</span><span class="fact-label">Rookie of the Year</span></div>
+    </div>
+
+    <!-- Career div with nested lists -->
+    <div class="section" id="career">
+        <h2>Career Journey</h2>
+        <p>Luka was born on February 28, 1999, in Ljubljana, Slovenia. Here are the stops that made him "Luka Magic":</p>
+        <ol class="career-list">
+            <li>
+                <span class="stop">Real Madrid (2015–2018)</span>
+                <ul>
+                    <li>Made his senior debut at 16, the youngest player in club history</li>
+                    <li>Led Madrid to the 2018 EuroLeague title</li>
+                    <li>Won 2018 EuroLeague MVP and Final Four MVP</li>
+                </ul>
+            </li>
+            <li>
+                <span class="stop">Dallas Mavericks (2018–2025)</span>
+                <ul>
+                    <li>Drafted 3rd overall by Atlanta, then traded to Dallas for Trae Young</li>
+                    <li>Won 2019 NBA Rookie of the Year</li>
+                    <li>Scored 73 points in a single game in January 2024</li>
+                    <li>Won the 2024 scoring title and the Western Conference Finals MVP on the way to the NBA Finals</li>
+                </ul>
+            </li>
+            <li>
+                <span class="stop">Los Angeles Lakers (2025–Present)</span>
+                <ul>
+                    <li>Traded to LA in February 2025 in a blockbuster deal for Anthony Davis</li>
+                    <li>Signed a three-year, $165 million extension</li>
+                    <li>Won his second scoring title in 2025–26, averaging 33.5 points per game</li>
+                    <li>Now the team's leader heading into the 2026–27 season</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <!-- Video div -->
+    <div class="section" id="video">
+        <h2>Highlights</h2>
+        <p>Deep threes, step-backs, and no-look passes from his 2025–26 season.</p>
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/x5kjIwZ3-Kw"
+                    title="Luka Dončić best plays from the 2025-26 season"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Tableau div -->
+    <div class="section" id="stats">
+        <h2>Scoring Analysis</h2>
+        <p>An interactive Tableau dashboard of Luka's points in every game of his first NBA seasons (2018–2024). Click the points on the chart to drill into a season.</p>
+        <div class="tableau-wrapper">
+            <tableau-viz id="tableauViz"
+                src="https://public.tableau.com/views/LUKADONCICSCORINGANALYSISsportsvizsunday/LUKADONCICSCORINGANALYSISSPORTSVIZSUNDAY"
+                toolbar="bottom"
+                hide-tabs>
+            </tableau-viz>
+        </div>
+        <p class="credit">Viz by Shangruff Raina on Tableau Public.</p>
+    </div>
+
+    <!-- Footer div -->
+    <div class="footer">
+        <p><a href="#top">Back to top</a> · <a href="index.html">My Résumé</a> · <a href="game.html">Play My Game</a></p>
+        <p>Built from scratch by Spencer Ferguson</p>
+    </div>
+
+    <!-- Tableau Embedding API -->
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</body>
+</html>
